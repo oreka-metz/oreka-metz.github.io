@@ -31,6 +31,7 @@
   <link rel="apple-touch-icon" href="assets/icon-192.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/premium.css">
   <script>document.documentElement.classList.replace("no-js","js");</script>
   <script id="site-ld" type="application/ld+json">
   {
@@ -70,7 +71,7 @@
   </header>
 
   <main id="contenu">
-    <section class="hero" id="jour" aria-labelledby="hero-title">
+    <section class="hero premium-reveal" id="jour" aria-labelledby="hero-title" style="--premium-delay: 0.1s;">
       <div class="wrap hero-open">
         <h1 id="hero-title" class="sr" data-bind="heroTitle">Oreka Metz, compte à rebours du jour J</h1>
         <img class="hero-logo" data-logo src="assets/logo-officiel.png?v=3" width="882" height="691" alt="OREKA" data-bind-alt="heroLogoAlt">
@@ -90,7 +91,7 @@
       </div>
     </section>
 
-    <section class="section" id="partenaires" aria-labelledby="partners-title">
+    <section class="section premium-reveal" id="partenaires" aria-labelledby="partners-title" style="--premium-delay: 0.2s;">
       <div class="wrap">
         <div class="section-head reveal">
           <span class="index-no" data-bind="sectionIndex1">01</span>
@@ -102,7 +103,7 @@
         <p class="prose reveal" data-bind="partnersIntro"></p>
         <div class="reel reveal" data-reel aria-roledescription="carrousel" data-bind-roledescription="reelRole" aria-label="Partenaires" data-bind-aria="reelLabel">
           <div class="reel-stage">
-            <button type="button" class="reel-card" data-card data-detail="Hôtel">
+            <button type="button" class="reel-card premium-reveal" data-card data-detail="Hôtel">
               <img class="reel-photo" alt="" src="assets/uploads/partenaire-1792151028005-0.jpg?v=1792151029692">
               <span class="reel-kicker">Pour le projet</span>
               <strong>LA CITADELLE</strong>
@@ -128,7 +129,7 @@
       </div>
     </section>
 
-    <section class="section band" id="oreka" aria-labelledby="oreka-title">
+    <section class="section band premium-reveal" id="oreka" aria-labelledby="oreka-title" style="--premium-delay: 0.3s;">
       <div class="wrap present">
         <div class="reveal">
           <p class="eyebrow" data-bind="projectEyebrow"></p>
@@ -137,23 +138,23 @@
         </div>
         <div class="reveal">
           <ul class="members">
-            <li><button type="button" class="is-named" aria-label="Julien PAHIN, Chef de Projet."><span class="member-mark">01</span><span class="member-name">Julien PAHIN</span><span class="member-role">Chef de Projet</span></button></li>
-            <li><button type="button" class="is-named" aria-label="Clara KAHINDO, Trésorière."><span class="member-mark">02</span><span class="member-name">Clara KAHINDO</span><span class="member-role">Trésorière</span></button></li>
-            <li><button type="button" class="is-named" aria-label="Sara SADEGHI, Chargée communication et logistique."><span class="member-mark">03</span><span class="member-name">Sara SADEGHI</span><span class="member-role">Chargée communication et logistique</span></button></li>
-            <li><button type="button" class="is-named" aria-label="Mouna MOSSI, Chargée relations entreprises &amp; clients."><span class="member-mark">04</span><span class="member-name">Mouna MOSSI</span><span class="member-role">Chargée relations entreprises &amp; clients</span></button></li>
-            <li><button type="button" class="is-named" aria-label="Nassim HEBBADJ, Chargé de logistique."><span class="member-mark">05</span><span class="member-name">Nassim HEBBADJ</span><span class="member-role">Chargé de logistique</span></button></li>
-            <li><button type="button" class="is-named" aria-label="Serhii DIDIICHUK, Trésorier."><span class="member-mark">06</span><span class="member-name">Serhii DIDIICHUK</span><span class="member-role">Trésorier</span></button></li>
-            <li><button type="button" class="is-named" aria-label="Walid BENYGHZER, Trésorier."><span class="member-mark">07</span><span class="member-name">Walid BENYGHZER</span><span class="member-role">Trésorier</span></button></li>
-            <li><button type="button" class="is-named" aria-label="Mrine FERERA, Chargée relations entreprises &amp; clients."><span class="member-mark">08</span><span class="member-name">Mrine FERERA</span><span class="member-role">Chargée relations entreprises &amp; clients</span></button></li>
-            <li><button type="button" class="is-named" aria-label="Alaa SIAHMED, Chargé de logistique."><span class="member-mark">09</span><span class="member-name">Alaa SIAHMED</span><span class="member-role">Chargé de logistique</span></button></li>
-            <li><button type="button" class="is-named" aria-label="San POIROT, Chargé de communication et media."><span class="member-mark">10</span><span class="member-name">San POIROT</span><span class="member-role">Chargé de communication et media</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="Julien PAHIN, Chef de Projet."><span class="member-mark">01</span><span class="member-name">Julien PAHIN</span><span class="member-role">Chef de Projet</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="Clara KAHINDO, Trésorière."><span class="member-mark">02</span><span class="member-name">Clara KAHINDO</span><span class="member-role">Trésorière</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="Sara SADEGHI, Chargée communication et logistique."><span class="member-mark">03</span><span class="member-name">Sara SADEGHI</span><span class="member-role">Chargée communication et logistique</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="Mouna MOSSI, Chargée relations entreprises &amp; clients."><span class="member-mark">04</span><span class="member-name">Mouna MOSSI</span><span class="member-role">Chargée relations entreprises &amp; clients</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="Nassim HEBBADJ, Chargé de logistique."><span class="member-mark">05</span><span class="member-name">Nassim HEBBADJ</span><span class="member-role">Chargé de logistique</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="Serhii DIDIICHUK, Trésorier."><span class="member-mark">06</span><span class="member-name">Serhii DIDIICHUK</span><span class="member-role">Trésorier</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="Walid BENYGHZER, Trésorier."><span class="member-mark">07</span><span class="member-name">Walid BENYGHZER</span><span class="member-role">Trésorier</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="Mrine FERERA, Chargée relations entreprises &amp; clients."><span class="member-mark">08</span><span class="member-name">Mrine FERERA</span><span class="member-role">Chargée relations entreprises &amp; clients</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="Alaa SIAHMED, Chargé de logistique."><span class="member-mark">09</span><span class="member-name">Alaa SIAHMED</span><span class="member-role">Chargé de logistique</span></button></li>
+            <li class="premium-reveal"><button type="button" class="is-named" aria-label="San POIROT, Chargé de communication et media."><span class="member-mark">10</span><span class="member-name">San POIROT</span><span class="member-role">Chargé de communication et media</span></button></li>
           </ul>
           <p class="member-caption" id="member-caption" aria-hidden="true" data-bind="memberCaption">10 membres du projet, IAE Metz.</p>
         </div>
       </div>
     </section>
 
-    <section class="section" id="rejoindre" aria-labelledby="partner-title">
+    <section class="section premium-reveal" id="rejoindre" aria-labelledby="partner-title" style="--premium-delay: 0.4s;">
       <div class="wrap form-compact">
         <div class="section-head reveal">
           <span class="index-no" data-bind="sectionIndex2">02</span>
@@ -236,7 +237,7 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer premium-reveal" style="--premium-delay: 0.5s;">
     <div class="wrap footer-grid">
       <div>
         <a class="brand" href="#jour" aria-label="Oreka Metz" data-bind-aria="brandLabel">
@@ -261,5 +262,6 @@
   <script src="js/config.js" defer></script>
   <script src="js/content.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/premium-ui.js" defer></script>
 </body>
 </html>
