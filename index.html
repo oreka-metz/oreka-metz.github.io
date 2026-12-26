@@ -32,6 +32,7 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/premium.css">
+  <link rel="stylesheet" href="css/transitions.css">
   <script>document.documentElement.classList.replace("no-js","js");</script>
   <script id="site-ld" type="application/ld+json">
   {
@@ -50,6 +51,15 @@
   </script>
 </head>
 <body>
+  <div id="page-loader">
+    <div class="loader-core">
+      <div class="loader-mark">OREKA</div>
+      <div class="loader-sub">Collectif IAE Metz</div>
+      <div class="loader-track">
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+  </div>
   <a class="skip" href="#contenu" data-bind="skipLink">Aller au contenu</a>
   <div class="scroll-progress" aria-hidden="true"></div>
   <noscript><p class="noscript" data-bind="noscript">Le texte du site reste lisible. Activez JavaScript pour le compte à rebours, la liste des partenaires et le formulaire.</p></noscript>
@@ -263,5 +273,6 @@
   <script src="js/content.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/premium-ui.js" defer></script>
+  <script src="js/transitions.js" defer></script>
 </body>
 </html>
