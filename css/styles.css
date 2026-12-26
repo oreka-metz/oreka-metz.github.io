@@ -23,22 +23,22 @@
 }
 
 :root {
-  --bg: #f2f7fc;
+  --bg: #faf8f5;
   --surface: #ffffff;
   --bg-raise: var(--surface);
-  --ink: #10243a;
-  --muted: #3a5672;
-  --faint: #5d7692;
-  --line-color: #1a78c4;
+  --ink: #2d241e;
+  --muted: #5a3d1f;
+  --faint: #8a6a5a;
+  --line-color: #c45a1a;
   --line: color-mix(in srgb, var(--line-color) 22%, transparent);
-  --pink: #0c6ebd;
-  --pink-2: #084e8c;
-  --pink-soft: #3c94d8;
+  --pink: #c45a1a;
+  --pink-2: #8a3d0d;
+  --pink-soft: #f09d6b;
   --ink-on-pink: #ffffff;
-  --link-hover: #063864;
-  --alert: #0a3a66;
-  --member-light: #1d74b8;
-  --member-light-2: #2f86c8;
+  --link-hover: #5a2706;
+  --alert: #8a3d0d;
+  --member-light: #d68c45;
+  --member-light-2: #e0a06b;
   --serif: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
   --sans: "Manrope", "Segoe UI", sans-serif;
   --shadow: 0 18px 40px color-mix(in srgb, var(--pink) 12%, transparent);
