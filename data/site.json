@@ -18,27 +18,27 @@
     "memberLight2": "#2f86c8"
   },
   "texts": {
-    "eyebrow": "GALA · mars 2027",
-    "countNote": "jeudi 11 mars 2027",
+    "eyebrow": "Association étudiante · MDSH IAE Metz",
+    "countNote": "Date indicative : 11 mars 2027 · Lieu à confirmer",
     "partnersTitle": "Nos Partenaire",
-    "partnersIntro": "Ils nous font confiance et nous accompagnent dans cette aventure professionnelle.",
-    "partnersHint": "Cliquez sur une carte pour découvrir le partenaire.",
-    "projectTitle": "10 membres, à l’IAE Metz.",
-    "projectBody": "OREKA réunit 10 étudiantes et étudiants en management et développement de systèmes hôteliers. Le groupe construit un réseau, invite des partenaires, et prépare le jour J.",
+    "partnersIntro": "OREKA Metz organise en mars une journée dédiée aux métiers de l’hôtellerie et de la restauration, avec des professionnels de Metz et de Trèves. Dix étudiants proposent leurs compétences en communication aux établissements partenaires, qui offrent un lot pour une tombola. Les fonds récoltés financent notre voyage d’études de fin d’année.",
+    "partnersHint": "Chaque partenaire offre un lot pour la tombola et reçoit de la visibilité adaptée. Aucun don n’est demandé.",
+    "projectTitle": "OREKA Metz — Association étudiante MDSH",
+    "projectBody": "Les métiers de l’hôtellerie, de la restauration et ceux qui les font vivre créent des moments mémorables, mais restent trop peu mis en lumière. OREKA Metz a pour objectifs de donner de la visibilité aux métiers et établissements de la région, de mettre en relation établissements et jeunes talents grâce à un job dating, de créer un lien entre Metz et Trèves, sa ville jumelle en Allemagne, et de financer le voyage d’études des 10 étudiants de l’association.",
     "formTitle": "Devenir notre partenaire",
-    "formIntro": "Choisissez votre place, puis laissez un nom, un établissement et un e-mail.",
-    "footer": "Site officiel d’OREKA",
+    "formIntro": "Nous ne demandons pas de don. Chaque partenaire offre un lot pour la tombola (bon cadeau, réduction ou offre découverte) et reçoit en échange de la visibilité adaptée à la valeur de son lot.",
+    "footer": "Site officiel d’OREKA Metz · Association étudiante MDSH",
     "partnersEyebrow": "Nos partenaires",
     "projectEyebrow": "L'équipe OREKA",
     "formEyebrow": "Rejoignez l'aventure",
-    "pageTitle": "OREKA — Projet hôtelier de l’IAE Metz",
-    "metaDescription": "Site officiel d’OREKA\n10 étudiantes et étudiants de l’IAE Metz en management et développement de systèmes hôteliers.",
-    "ogTitle": "OREKA — Projet hôtelier de l'IAE Metz",
-    "ogDescription": "Site officiel du collectif OREKA. 10 étudiantes et étudiants en management hôtelier préparent le Jour J, mars 2027.",
-    "twitterTitle": "OREKA — Metz",
-    "twitterDescription": "OREKA",
-    "schemaName": "OREKA",
-    "schemaDescription": "OREKA",
+    "pageTitle": "OREKA Metz — Association étudiante MDSH, IAE Metz",
+    "metaDescription": "OREKA Metz, association étudiante du Master Management et développement des services hôteliers (MDSH), IAE Metz, Université de Lorraine. Journée dédiée aux métiers de l'hôtellerie et de la restauration en mars, avec des professionnels de Metz et de Trèves.",
+    "ogTitle": "OREKA Metz — Association étudiante MDSH",
+    "ogDescription": "Journée dédiée aux métiers de l'hôtellerie et de la restauration en mars, avec des professionnels de Metz et de Trèves. Tombola, job dating et cocktail partenaires.",
+    "twitterTitle": "OREKA Metz — MDSH IAE Metz",
+    "twitterDescription": "Association étudiante MDSH, IAE Metz, Université de Lorraine. Journée métiers hôtellerie-restauration en mars, Metz et Trèves.",
+    "schemaName": "OREKA Metz",
+    "schemaDescription": "Association étudiante du Master Management et développement des services hôteliers (MDSH), IAE Metz, Université de Lorraine.",
     "schemaCity": "Metz",
     "brandLabel": "Oreka Metz",
     "heroLogoAlt": "OREKA",
@@ -48,12 +48,12 @@
     "navMenu": "Menu",
     "navClose": "Fermer",
     "navAria": "Navigation principale",
-    "navJour": "GALA",
+    "navJour": "Jour J",
     "navPartners": "Partenaires",
     "navProject": "OREKA",
     "navMentions": "Mentions",
     "navCta": "Devenir partenaire",
-    "heroTitle": "OREKA — Le jour J approche",
+    "heroTitle": "OREKA Metz — Le jour J approche",
     "unitDays": "jours",
     "unitHours": "heures",
     "unitMinutes": "minutes",
@@ -68,7 +68,7 @@
     "reelPrev": "Partenaire précédent",
     "reelNext": "Partenaire suivant",
     "reelEmpty": "Choisissez une carte, ou laissez la liste tourner.",
-    "memberCaption": "Découvrez les 10 membres du collectif OREKA.",
+    "memberCaption": "10 étudiants du master MDSH, IAE Metz, Université de Lorraine · Association OREKA Metz en partenariat avec le BDE.",
     "memberEmpty": "Membre {n} du projet, IAE Metz.",
     "memberWithName": "{who}, membre du projet, IAE Metz.",
     "memberWithRole": "Membre {n}, {role}.",
@@ -174,52 +174,52 @@
     {
       "prenom": "Julien",
       "nom": "PAHIN",
-      "role": "Chef de Projet"
+      "role": "Direction"
     },
     {
       "prenom": "Clara",
       "nom": "KAHINDO",
-      "role": "Trésorière"
+      "role": "Finance"
     },
     {
       "prenom": "Sara",
       "nom": "SADEGHI",
-      "role": "Chargée communication et logistique"
+      "role": "Communication"
     },
     {
       "prenom": "Mouna",
       "nom": "MOSSI",
-      "role": "Chargée relations entreprises & clients"
+      "role": "Communication"
     },
     {
       "prenom": "Nassim",
       "nom": "HEBBADJ",
-      "role": "Chargé de logistique"
+      "role": "Logistique"
     },
     {
       "prenom": "Serhii",
       "nom": "DIDIICHUK",
-      "role": "Trésorier"
+      "role": "Partenaires"
     },
     {
       "prenom": "Walid",
       "nom": "BENYGHZER",
-      "role": "Trésorier"
+      "role": "Finance"
     },
     {
       "prenom": "Mrine",
       "nom": "FERERA",
-      "role": "Chargée relations entreprises & clients"
+      "role": "Logistique"
     },
     {
       "prenom": "Alaa",
       "nom": "SIAHMED",
-      "role": "Chargé de logistique"
+      "role": "Partenaires"
     },
     {
       "prenom": "San",
       "nom": "POIROT",
-      "role": "Chargé de communication et media"
+      "role": "Communication"
     }
   ],
   "partners": [
