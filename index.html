@@ -9,8 +9,8 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OREKA — Projet hôtelier de l'IAE Metz</title>
-  <meta name="description" data-bind-content="metaDescription" content="Site officiel d'OREKA, 10 étudiantes et étudiants de l'IAE Metz en management et développement de systèmes hôteliers. Compte à rebours du jour J, partenaires et formulaire.">
+  <title>OREKA — Projet hôtelier de l’IAE Metz</title>
+  <meta name="description" data-bind-content="metaDescription" content="Site officiel d’OREKA, 10 étudiantes et étudiants de l’IAE Metz en management et développement de systèmes hôteliers. Compte à rebours du jour J, partenaires et formulaire.">
   <meta name="author" content="Collectif OREKA">
   <meta name="theme-color" content="#f2f7fc">
   <link rel="canonical" href="https://oreka-metz.github.io/">
@@ -18,20 +18,18 @@
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="OREKA">
   <meta property="og:title" data-bind-content="ogTitle" content="OREKA — Le jour J, les partenaires">
-  <meta property="og:description" data-bind-content="ogDescription" content="10 étudiants de l'IAE Metz. Jour J indicatif le 11 mars 2027. Hôtels, restaurants, traiteurs, animateurs et DJ.">
+  <meta property="og:description" data-bind-content="ogDescription" content="10 étudiants de l’IAE Metz. Jour J indicatif le 11 mars 2027. Hôtels, restaurants, traiteurs, animateurs et DJ.">
   <meta property="og:url" content="https://oreka-metz.github.io/">
   <meta property="og:image" content="https://oreka-metz.github.io/assets/og.png?v=3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" data-bind-content="twitterTitle" content="OREKA — Metz">
-  <meta name="twitter:description" data-bind-content="twitterDescription" content="OREKA, projet de l'IAE Metz. Jour J indicatif le 11 mars 2027, partenaires et formulaire.">
+  <meta name="twitter:description" data-bind-content="twitterDescription" content="OREKA, projet de l’IAE Metz. Jour J indicatif le 11 mars 2027, partenaires et formulaire.">
   <meta name="twitter:image" content="https://oreka-metz.github.io/assets/og.png?v=3">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
   <link rel="manifest" href="site.webmanifest">
-  <!-- THEME SYSTEM - AJOUTÉ -->
-  <link rel="stylesheet" href="css/themes.css">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.replace("no-js","js");</script>
   <script id="site-ld" type="application/ld+json">
@@ -39,7 +37,7 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "OREKA",
-    "description": "Projet de 10 étudiantes et étudiants de l'IAE Metz, en management et développement de systèmes hôteliers.",
+    "description": "Projet de 10 étudiantes et étudiants de l’IAE Metz, en management et développement de systèmes hôteliers.",
     "url": "https://oreka-metz.github.io/",
     "logo": "https://oreka-metz.github.io/assets/logo-officiel.png?v=3",
     "address": {
@@ -53,265 +51,215 @@
 <body>
   <a class="skip" href="#contenu" data-bind="skipLink">Aller au contenu</a>
   <div class="scroll-progress" aria-hidden="true"></div>
-  <noscript><p class="noscript" data-bind="noscript">Le texte de votre site nécessite JavaScript pour s'afficher correctement.</p></noscript>
+  <noscript><p class="noscript" data-bind="noscript">Le texte du site reste lisible. Activez JavaScript pour le compte à rebours, la liste des partenaires et le formulaire.</p></noscript>
+
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Oreka Metz" data-bind-aria="brandLabel">
+      <a class="brand" href="#jour" aria-label="Oreka Metz" data-bind-aria="brandLabel">
         <img data-logo src="assets/logo-officiel.png?v=3" width="882" height="691" alt="">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-bind="navMenu">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Navigation principale" data-bind-aria="navAria">
-        <a class="nav-link" href="index.html#jour" data-bind="navJour">Jour J</a>
-        <a class="nav-link" href="index.html#partenaires" data-bind="navPartners">Partenaires</a>
-        <a class="nav-link" href="index.html#oreka" data-bind="navProject">OREKA</a>
+        <a class="nav-link" href="#jour" data-bind="navJour">Jour J</a>
+        <a class="nav-link" href="#partenaires" data-bind="navPartners">Partenaires</a>
+        <a class="nav-link" href="#oreka" data-bind="navProject">OREKA</a>
         <a href="mentions.html" data-bind="navMentions">Mentions</a>
-        <a class="nav-cta" href="index.html#rejoindre" data-bind="navCta">Devenir partenaire</a>
+        <a class="nav-cta" href="#rejoindre" data-bind="navCta">Devenir partenaire</a>
       </nav>
     </div>
   </header>
+
   <main id="contenu">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow" data-bind="eyebrow">Projet hôtelier IAE Metz</p>
-          <h1 id="hero-title"><span class="brand-name" data-bind="heroTitle">OREKA</span><br><em data-bind="heroSubtitle">Le jour J approche</em></h1>
-          <p class="lede" data-bind="heroLeade">10 étudiantes et étudiants en management et développement de systèmes hôteliers. Préparons ensemble l'événement de l'année.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#rejoindre" data-bind="ctaPrimary">Devenir partenaire</a>
-            <a class="btn btn-ghost" href="#contact" data-bind="ctaSecondary">Nous contacter</a>
-          </div>
-          <ul class="facts" aria-label="Chiffres clés">
-            <li><strong>10</strong><span>Étudiants</span></li>
-            <li><strong>1</strong><span>Projet commun</span></li>
-            <li><strong>2027</strong><span>Jour J</span></li>
-          </ul>
+    <section class="hero" id="jour" aria-labelledby="hero-title">
+      <div class="wrap hero-open">
+        <h1 id="hero-title" class="sr" data-bind="heroTitle">Oreka Metz, compte à rebours du jour J</h1>
+        <img class="hero-logo" data-logo src="assets/logo-officiel.png?v=3" width="882" height="691" alt="OREKA" data-bind-alt="heroLogoAlt">
+        <p class="eyebrow" data-bind="eyebrow">Jour J · mars 2027</p>
+        <div class="count" data-countdown aria-hidden="true">
+          <div><strong data-count="days">00</strong><span data-bind="unitDays">jours</span></div>
+          <div><strong data-count="hours">00</strong><span data-bind="unitHours">heures</span></div>
+          <div><strong data-count="minutes">00</strong><span data-bind="unitMinutes">minutes</span></div>
+          <div><strong data-count="seconds">00</strong><span data-bind="unitSeconds">secondes</span></div>
         </div>
-        <div class="net-frame">
-          <canvas data-network aria-hidden="true"></canvas>
+        <p class="sr" id="count-live" aria-live="polite"></p>
+        <p class="count-note" data-bind="countNote">jeudi 11 mars 2027</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#rejoindre" data-bind="heroCta">Devenir partenaire</a>
+          <a class="btn btn-ghost" href="#oreka" data-bind="heroSecondary">Lire la présentation</a>
         </div>
       </div>
     </section>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <div class="marquee-group">
-          <span>Hôtels</span><span>Restaurants</span><span>Traiteurs</span><span>Animateurs</span><span>DJ</span>
-        </div>
-        <div class="marquee-group">
-          <span>Hôtels</span><span>Restaurants</span><span>Traiteurs</span><span>Animateurs</span><span>DJ</span>
-        </div>
-      </div>
-    </div>
-
-    <section class="section band" id="jour" aria-labelledby="jour-title">
+    <section class="section" id="partenaires" aria-labelledby="partners-title">
       <div class="wrap">
-        <header class="section-head">
-          <span class="index-no">01</span>
+        <div class="section-head reveal">
+          <span class="index-no" data-bind="sectionIndex1">01</span>
           <div>
-            <h2 id="jour-title" data-bind="jourTitle">Le Jour J</h2>
-            <p data-bind="jourDescription">Un compte à rebours vivant vers le 11 mars 2027, date indicative de notre grand événement.</p>
-          </div>
-        </header>
-        <div class="hero-open">
-          <div class="count" role="timer" aria-live="polite" aria-label="Compte à rebours">
-            <div><strong data-bind="countDays">00</strong><span data-bind="countDaysLabel">Jours</span></div>
-            <div><strong data-bind="countHours">00</strong><span data-bind="countHoursLabel">Heures</span></div>
-            <div><strong data-bind="countMinutes">00</strong><span data-bind="countMinutesLabel">Minutes</span></div>
-            <div><strong data-bind="countSeconds">00</strong><span data-bind="countSecondsLabel">Secondes</span></div>
-          </div>
-          <p class="count-note" data-bind="countNote">Date indicative : 11 mars 2027 • Heure de Paris</p>
-          <div class="actions" style="justify-content:center;margin-top:1.5rem;">
-            <a class="btn btn-primary" href="#rejoindre" data-bind="navCta">Devenir partenaire</a>
+            <p class="eyebrow" data-bind="partnersEyebrow"></p>
+            <h2 id="partners-title" data-bind="partnersTitle">Nos Partenaire</h2>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="partenaires" aria-labelledby="partenaires-title">
-      <div class="wrap">
-        <header class="section-head">
-          <span class="index-no">02</span>
-          <div>
-            <h2 id="partenaires-title" data-bind="partnersTitle">Nos Partenaires</h2>
-            <p data-bind="partnersDescription">Ils nous font confiance et nous accompagnent dans cette aventure humaine et professionnelle.</p>
+        <p class="prose reveal" data-bind="partnersIntro"></p>
+        <div class="reel reveal" data-reel aria-roledescription="carrousel" data-bind-roledescription="reelRole" aria-label="Partenaires" data-bind-aria="reelLabel">
+          <div class="reel-stage">
+            <button type="button" class="reel-card" data-card data-detail="Hôtel">
+              <img class="reel-photo" alt="" src="assets/uploads/partenaire-1792151028005-0.jpg?v=1792151029692">
+              <span class="reel-kicker">Pour le projet</span>
+              <strong>LA CITADELLE</strong>
+            </button>
+            <button type="button" class="reel-card" data-card data-detail="School of management">
+              <img class="reel-photo" alt="" src="assets/uploads/partenaire-1792151398522-1.jpg?v=1792151400078">
+              <span class="reel-kicker">Pour le projet</span>
+              <strong>IAE METZ</strong>
+            </button>
+            <button type="button" class="reel-card" data-card data-detail="ASSOCIATION">
+              <img class="reel-photo" alt="" src="assets/uploads/partenaire-1792151400078-2.jpg?v=1792151401820">
+              <span class="reel-kicker">Pour le projet</span>
+              <strong>BDA</strong>
+            </button>
           </div>
-        </header>
-        <div class="switcher" role="tablist" aria-label="Catégories de partenaires">
-          <div class="tabs" role="tablist">
-            <button role="tab" aria-selected="true" aria-controls="panel-hotel" id="tab-hotel" data-bind="tabHotel">🏨 Hôtels</button>
-            <button role="tab" aria-selected="false" aria-controls="panel-restaurant" id="tab-restaurant" data-bind="tabRestaurant">🍽️ Restaurants</button>
-            <button role="tab" aria-selected="false" aria-controls="panel-traiteur" id="tab-traiteur" data-bind="tabTraiteur">🥘 Traiteurs</button>
-            <button role="tab" aria-selected="false" aria-controls="panel-animateur" id="tab-animateur" data-bind="tabAnimateur">🎭 Animateurs</button>
-            <button role="tab" aria-selected="false" aria-controls="panel-dj" id="tab-dj" data-bind="tabDj">🎧 DJ</button>
+          <div class="reel-nav">
+            <button class="reel-arrow" type="button" data-prev aria-label="Partenaire précédent" data-bind-aria="reelPrev">‹</button>
+            <button class="reel-arrow" type="button" data-next aria-label="Partenaire suivant" data-bind-aria="reelNext">›</button>
           </div>
-          <div role="tabpanel" id="panel-hotel" aria-labelledby="tab-hotel" class="panel">
-            <div id="partners-hotel" class="chips"></div>
-          </div>
-          <div role="tabpanel" id="panel-restaurant" aria-labelledby="tab-restaurant" class="panel" hidden>
-            <div id="partners-restaurant" class="chips"></div>
-          </div>
-          <div role="tabpanel" id="panel-traiteur" aria-labelledby="tab-traiteur" class="panel" hidden>
-            <div id="partners-traiteur" class="chips"></div>
-          </div>
-          <div role="tabpanel" id="panel-animateur" aria-labelledby="tab-animateur" class="panel" hidden>
-            <div id="partners-animateur" class="chips"></div>
-          </div>
-          <div role="tabpanel" id="panel-dj" aria-labelledby="tab-dj" class="panel" hidden>
-            <div id="partners-dj" class="chips"></div>
-          </div>
+          <p class="reel-detail" id="reel-detail" data-bind="reelEmpty">Choisissez une carte, ou laissez la liste tourner.</p>
+          <p class="hint reel-hint" data-bind="partnersHint"></p>
         </div>
       </div>
     </section>
 
     <section class="section band" id="oreka" aria-labelledby="oreka-title">
-      <div class="wrap collectif-layout">
-        <div>
-          <h2 id="oreka-title" class="giant" data-bind="orekaGiant">OREKA</h2>
+      <div class="wrap present">
+        <div class="reveal">
+          <p class="eyebrow" data-bind="projectEyebrow"></p>
+          <h2 id="oreka-title" data-bind="projectTitle">10 membres, à l’IAE Metz.</h2>
+          <p class="prose" data-bind="projectBody">OREKA réunit 10 étudiantes et étudiants en management et développement de systèmes hôteliers. Le groupe construit un réseau, invite des partenaires, et prépare le jour J.</p>
         </div>
-        <div>
-          <p class="prose" data-bind="orekaDescription">OREKA, c'est 10 étudiantes et étudiants de l'IAE Metz réunis autour d'un projet commun : concevoir, développer et gérer un concept hôtelier innovant. De la stratégie à l'opérationnel, chaque membre apporte son expertise pour faire de ce projet une réussite collective.</p>
-          <ul class="members" role="list" aria-label="Membres de l'équipe" id="members-list"></ul>
-          <p class="member-caption" aria-live="polite" id="member-caption" data-bind="memberCaption">Survolez un membre pour voir son rôle</p>
+        <div class="reveal">
+          <ul class="members">
+            <li><button type="button" class="is-named" aria-label="Julien PAHIN, Chef de Projet."><span class="member-mark">01</span><span class="member-name">Julien PAHIN</span><span class="member-role">Chef de Projet</span></button></li>
+            <li><button type="button" class="is-named" aria-label="Clara KAHINDO, Trésorière."><span class="member-mark">02</span><span class="member-name">Clara KAHINDO</span><span class="member-role">Trésorière</span></button></li>
+            <li><button type="button" class="is-named" aria-label="Sara SADEGHI, Chargée communication et logistique."><span class="member-mark">03</span><span class="member-name">Sara SADEGHI</span><span class="member-role">Chargée communication et logistique</span></button></li>
+            <li><button type="button" class="is-named" aria-label="Mouna MOSSI, Chargée relations entreprises &amp; clients."><span class="member-mark">04</span><span class="member-name">Mouna MOSSI</span><span class="member-role">Chargée relations entreprises &amp; clients</span></button></li>
+            <li><button type="button" class="is-named" aria-label="Nassim HEBBADJ, Chargé de logistique."><span class="member-mark">05</span><span class="member-name">Nassim HEBBADJ</span><span class="member-role">Chargé de logistique</span></button></li>
+            <li><button type="button" class="is-named" aria-label="Serhii DIDIICHUK, Trésorier."><span class="member-mark">06</span><span class="member-name">Serhii DIDIICHUK</span><span class="member-role">Trésorier</span></button></li>
+            <li><button type="button" class="is-named" aria-label="Walid BENYGHZER, Trésorier."><span class="member-mark">07</span><span class="member-name">Walid BENYGHZER</span><span class="member-role">Trésorier</span></button></li>
+            <li><button type="button" class="is-named" aria-label="Mrine FERERA, Chargée relations entreprises &amp; clients."><span class="member-mark">08</span><span class="member-name">Mrine FERERA</span><span class="member-role">Chargée relations entreprises &amp; clients</span></button></li>
+            <li><button type="button" class="is-named" aria-label="Alaa SIAHMED, Chargé de logistique."><span class="member-mark">09</span><span class="member-name">Alaa SIAHMED</span><span class="member-role">Chargé de logistique</span></button></li>
+            <li><button type="button" class="is-named" aria-label="San POIROT, Chargé de communication et media."><span class="member-mark">10</span><span class="member-name">San POIROT</span><span class="member-role">Chargé de communication et media</span></button></li>
+          </ul>
+          <p class="member-caption" id="member-caption" aria-hidden="true" data-bind="memberCaption">10 membres du projet, IAE Metz.</p>
         </div>
       </div>
     </section>
 
-    <section class="section" id="rejoindre" aria-labelledby="rejoindre-title">
-      <div class="wrap">
-        <header class="section-head">
-          <span class="index-no">03</span>
+    <section class="section" id="rejoindre" aria-labelledby="partner-title">
+      <div class="wrap form-compact">
+        <div class="section-head reveal">
+          <span class="index-no" data-bind="sectionIndex2">02</span>
           <div>
-            <h2 id="rejoindre-title" data-bind="joinTitle">Devenir Partenaire</h2>
-            <p data-bind="joinDescription">Rejoignez l'aventure OREKA et associez votre image à un projet étudiant ambitieux et porteur de sens.</p>
+            <p class="eyebrow" data-bind="formEyebrow"></p>
+            <h2 id="partner-title" data-bind="formTitle">Devenir notre partenaire</h2>
           </div>
-        </header>
-        <div class="studio">
-          <div>
-            <form id="partner-form" class="form-compact" novalidate>
-              <div class="form-alert" id="form-alert" hidden></div>
-              <fieldset>
-                <legend data-bind="formLegend">Vos coordonnées</legend>
-                <div class="form-grid">
-                  <div class="field wide">
-                    <label for="company" data-bind="formCompanyLabel">Entreprise / Organisation <span aria-hidden="true">*</span></label>
-                    <input type="text" id="company" name="company" required autocomplete="organization" data-bind="formCompanyPlaceholder">
-                  </div>
-                  <div class="field">
-                    <label for="firstname" data-bind="formFirstnameLabel">Prénom <span aria-hidden="true">*</span></label>
-                    <input type="text" id="firstname" name="firstname" required autocomplete="given-name" data-bind="formFirstnamePlaceholder">
-                  </div>
-                  <div class="field">
-                    <label for="lastname" data-bind="formLastnameLabel">Nom <span aria-hidden="true">*</span></label>
-                    <input type="text" id="lastname" name="lastname" required autocomplete="family-name" data-bind="formLastnamePlaceholder">
-                  </div>
-                  <div class="field">
-                    <label for="email" data-bind="formEmailLabel">Email <span aria-hidden="true">*</span></label>
-                    <input type="email" id="email" name="email" required autocomplete="email" data-bind="formEmailPlaceholder">
-                  </div>
-                  <div class="field">
-                    <label for="phone" data-bind="formPhoneLabel">Téléphone</label>
-                    <input type="tel" id="phone" name="phone" autocomplete="tel" data-bind="formPhonePlaceholder">
-                  </div>
-                  <div class="field wide">
-                    <label for="role" data-bind="formRoleLabel">Votre rôle / Poste</label>
-                    <input type="text" id="role" name="role" autocomplete="organization-title" data-bind="formRolePlaceholder">
-                  </div>
-                </div>
-              </fieldset>
-              <fieldset>
-                <legend data-bind="formPartnerLegend">Type de partenariat</legend>
-                <div class="choices choices-inline" role="radiogroup" aria-labelledby="formPartnerLegend">
-                  <label class="choice choice-simple">
-                    <input type="radio" name="partnerType" value="hotel" required>
-                    <span>🏨 Hôtel / Hébergement</span>
-                  </label>
-                  <label class="choice choice-simple">
-                    <input type="radio" name="partnerType" value="restaurant">
-                    <span>🍽️ Restaurant</span>
-                  </label>
-                  <label class="choice choice-simple">
-                    <input type="radio" name="partnerType" value="traiteur">
-                    <span>🥘 Traiteur</span>
-                  </label>
-                </div>
-                <div class="choices choices-inline" role="radiogroup">
-                  <label class="choice choice-simple">
-                    <input type="radio" name="partnerType" value="animateur">
-                    <span>🎭 Animateur</span>
-                  </label>
-                  <label class="choice choice-simple">
-                    <input type="radio" name="partnerType" value="dj">
-                    <span>🎧 DJ</span>
-                  </label>
-                  <label class="choice choice-simple">
-                    <input type="radio" name="partnerType" value="autre">
-                    <span>🤝 Autre</span>
-                  </label>
-                </div>
-              </fieldset>
-              <fieldset>
-                <legend data-bind="formMessageLegend">Votre message</legend>
-                <div class="field wide">
-                  <label for="message" data-bind="formMessageLabel">Message <span aria-hidden="true">*</span></label>
-                  <textarea id="message" name="message" required rows="4" data-bind="formMessagePlaceholder"></textarea>
-                </div>
-              </fieldset>
-              <div class="consent">
-                <input type="checkbox" id="consent" name="consent" required>
-                <label for="consent" data-bind="formConsent">J'accepte d'être recontacté par l'équipe OREKA dans le cadre de ce partenariat.</label>
-              </div>
-              <button type="submit" class="btn btn-primary" data-bind="formSubmit">Envoyer ma candidature</button>
-              <p class="hint" data-bind="formHint">Les champs marqués <span aria-hidden="true">*</span> sont obligatoires.</p>
-            </form>
-          </div>
-          <aside class="stage">
-            <div class="pass">
-              <canvas data-network aria-hidden="true"></canvas>
-              <p class="pass-kicker" data-bind="passKicker">Votre badge partenaire</p>
-              <p data-bind="passText">Une fois validé, vous recevrez votre badge officiel de partenaire OREKA.</p>
-            </div>
-          </aside>
         </div>
-        <div id="form-success" class="success" hidden>
-          <h3 data-bind="successTitle">Candidature envoyée !</h3>
-          <p data-bind="successMessage">Merci pour votre intérêt. L'équipe OREKA vous recontactera sous peu.</p>
+        <p class="prose reveal" data-bind="formIntro">Choisissez votre place, puis laissez un nom, un établissement et un e-mail.</p>
+
+        <form id="partner-form" action="#rejoindre" method="post" novalidate>
+          <div id="form-alert" class="form-alert" role="alert" tabindex="-1" hidden></div>
+          <div id="form-body">
+            <p class="hp-field" aria-hidden="true">
+              <label for="company" data-bind="honeypotLabel">Société</label>
+              <input id="company" name="_honey" type="text" tabindex="-1" autocomplete="off">
+            </p>
+            <fieldset id="role-set" tabindex="-1">
+              <legend data-bind="roleLegend">Vous êtes</legend>
+              <p class="group-label" data-bind="roleGroupProject">Pour le projet</p>
+              <div class="choices choices-inline">
+                <label class="choice choice-simple"><input type="radio" name="role" value="hotel"><span><strong data-bind="roleHotel">Hôtel</strong></span></label>
+                <label class="choice choice-simple"><input type="radio" name="role" value="restaurant"><span><strong data-bind="roleRestaurant">Restaurant</strong></span></label>
+                <label class="choice choice-simple"><input type="radio" name="role" value="traiteur"><span><strong data-bind="roleTraiteur">Traiteur</strong></span></label>
+              </div>
+              <p class="group-label" data-bind="roleGroupEvent">Pour le jour de l’événement</p>
+              <div class="choices choices-inline choices-event">
+                <label class="choice choice-simple"><input type="radio" name="role" value="animateur"><span><strong data-bind="roleAnimateur">Animateur</strong></span></label>
+                <label class="choice choice-simple"><input type="radio" name="role" value="dj"><span><strong data-bind="roleDj">DJ</strong></span></label>
+              </div>
+              <p class="place-line" id="network-sentence" data-bind="placePrompt">Choisissez hôtel, restaurant, traiteur, animateur ou DJ.</p>
+              <p class="field-error" id="err-role-set" hidden></p>
+            </fieldset>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="nom" data-bind="labelNom">Nom</label>
+                <input id="nom" name="nom" autocomplete="name" maxlength="80" required>
+                <p class="field-error" id="err-nom" hidden></p>
+              </div>
+              <div class="field">
+                <label for="structure" data-bind="labelStructure">Établissement</label>
+                <input id="structure" name="structure" autocomplete="organization" maxlength="120" required>
+                <p class="field-error" id="err-structure" hidden></p>
+              </div>
+              <div class="field wide">
+                <label for="email" data-bind="labelEmail">E-mail</label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" required>
+                <p class="field-error" id="err-email" hidden></p>
+              </div>
+              <div class="field wide">
+                <label for="message"><span data-bind="labelMessage">Message</span> <span class="hint" data-bind="labelOptional">(facultatif)</span></label>
+                <textarea id="message" name="message" maxlength="1500" placeholder="Un mot suffit, si vous voulez préciser." data-bind-placeholder="messagePlaceholder"></textarea>
+              </div>
+            </div>
+
+            <label class="consent" id="consent-label">
+              <input id="consent" name="consent" type="checkbox" required>
+              <span><span data-bind="consent">Je confirme que ces informations peuvent être transmises au collectif OREKA, uniquement pour répondre à ma demande de partenariat.</span> <a href="mentions.html" data-bind="mentionsLink">Mentions légales</a></span>
+            </label>
+            <p class="field-error" id="err-consent" hidden></p>
+            <button class="btn btn-primary" type="submit" data-bind="submitPrepare">Préparer la demande</button>
+            <p class="hint" data-bind="formHint">Vous voyez le message avant qu’il soit transmis.</p>
+          </div>
+        </form>
+
+        <div id="form-success" class="success" tabindex="-1" hidden>
+          <p class="eyebrow" data-bind="successEyebrow">Partenariat</p>
+          <h3 id="success-title" data-bind="successReadyTitle">Demande prête</h3>
+          <p id="success-lead"></p>
+          <pre class="message-preview" id="message-preview"></pre>
+          <div class="actions">
+            <button class="btn btn-primary" id="confirm-send" type="button" data-bind="confirmSend">Envoyer la demande</button>
+            <a class="btn btn-ghost" id="mailto-link" href="#rejoindre" data-bind="openMail">Ouvrir dans l’e-mail</a>
+            <button class="btn btn-ghost" id="copy-message" type="button" data-bind="copyMessage">Copier le message</button>
+            <button class="btn btn-ghost" id="new-request" type="button" data-bind="newRequest">Nouvelle demande</button>
+          </div>
         </div>
       </div>
     </section>
   </main>
+
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <a class="brand" href="index.html" aria-label="Oreka Metz" data-bind-aria="brandLabel">
+        <a class="brand" href="#jour" aria-label="Oreka Metz" data-bind-aria="brandLabel">
           <img data-logo src="assets/logo-officiel.png?v=3" width="882" height="691" alt="">
         </a>
-        <p data-bind="footerDescription">Projet étudiant de l'IAE Metz — Promotion 2027</p>
+        <p data-bind="footer">Site officiel d’OREKA</p>
       </div>
-      <nav aria-label="Liens utiles">
-        <p class="footer-label" data-bind="footerNavLabel">Navigation</p>
-        <a href="index.html#jour" data-bind="navJour">Jour J</a>
-        <a href="index.html#partenaires" data-bind="navPartners">Partenaires</a>
-        <a href="index.html#oreka" data-bind="navProject">OREKA</a>
-        <a href="index.html#rejoindre" data-bind="navCta">Devenir partenaire</a>
-        <a href="mentions.html" data-bind="navMentions">Mentions légales</a>
-      </nav>
       <div>
-        <p class="footer-label" data-bind="footerContactLabel">Contact</p>
-        <a href="mailto:siahmedalaa@gmail.com" data-bind="footerEmail">siahmedalaa@gmail.com</a>
-        <a href="https://www.iae-metz.fr" target="_blank" rel="noopener" data-bind="footerIae">IAE Metz</a>
-        <img class="mark-official" src="assets/logo.svg" alt="Marque officielle" data-logo-svg>
+        <p class="footer-label" data-bind="footerExplore">Explorer</p>
+        <a href="#jour" data-bind="footJour">Le jour J</a>
+        <a href="#partenaires" data-bind="footPartners">Les partenaires</a>
+        <a href="#oreka" data-bind="footProject">Le projet</a>
+        <a href="#rejoindre" data-bind="footJoin">Devenir partenaire</a>
       </div>
     </div>
     <div class="wrap footer-base">
-      <p data-bind="footerCopyright">© 2024 OREKA — Tous droits réservés</p>
-      <p><a href="mentions.html" data-bind="navMentions">Mentions légales</a></p>
+      <p data-bind="copyright">© 2026 Collectif OREKA</p>
+      <a href="mentions.html" data-bind="footMentions">Mentions légales</a>
     </div>
   </footer>
-  <!-- THEME MANAGER - AJOUTÉ -->
-  <script src="js/theme-manager.js"></script>
-  <!-- Optionnel : auto-season -->
-  <!-- <script src="js/theme-auto.js"></script> -->
-  <script src="js/main.js"></script>
-  <script src="js/content.js"></script>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/content.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

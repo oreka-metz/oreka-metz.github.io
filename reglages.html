@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr" class="no-js" data-title="reglagesTitle">
+<html lang="fr">
 <head>
   <script>
     if (location.hostname === "siahmedalaa.github.io") {
@@ -10,125 +10,124 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Réglages — OREKA</title>
-  <meta name="description" data-bind-content="reglagesDescription" content="Interface d'administration du site OREKA.">
+  <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#f2f7fc">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <!-- THEME SYSTEM - AJOUTÉ -->
-  <link rel="stylesheet" href="css/themes.css">
-  <link rel="stylesheet" href="css/reglages.css">
   <link rel="stylesheet" href="css/styles.css">
-  <script>document.documentElement.classList.replace("no-js","js");</script>
+  <link rel="stylesheet" href="css/reglages.css">
 </head>
 <body>
-  <a class="skip" href="#contenu" data-bind="skipLink">Aller au contenu</a>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Oreka Metz" data-bind-aria="brandLabel">
-        <img data-logo src="assets/logo-officiel.png?v=3" width="882" height="691" alt="">
-      </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-bind="navMenu">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Navigation principale" data-bind-aria="navAria">
-        <a class="nav-link" href="index.html#jour" data-bind="navJour">Jour J</a>
-        <a class="nav-link" href="index.html#partenaires" data-bind="navPartners">Partenaires</a>
-        <a class="nav-link" href="index.html#oreka" data-bind="navProject">OREKA</a>
-        <a href="mentions.html" data-bind="navMentions">Mentions</a>
-        <a class="nav-cta" href="index.html#rejoindre" data-bind="navCta">Devenir partenaire</a>
-      </nav>
-    </div>
-  </header>
-  <main id="contenu">
-    <div class="wrap editor">
-      <header class="editor-head">
-        <h1 data-bind="reglagesTitle">Réglages du site</h1>
-        <a class="btn btn-ghost" href="index.html" data-bind="reglagesBack">← Retour au site</a>
-      </header>
-      <div class="switcher">
-        <div class="tabs" role="tablist" aria-label="Sections d'administration">
-          <button role="tab" aria-selected="true" aria-controls="tab-partenaires" id="tab-btn-partenaires" data-bind="tabPartenaires">🤝 Partenaires</button>
-          <button role="tab" aria-selected="false" aria-controls="tab-membres" id="tab-btn-membres" data-bind="tabMembres">👥 Membres</button>
-          <button role="tab" aria-selected="false" aria-controls="tab-evenement" id="tab-btn-evenement" data-bind="tabEvenement">📅 Événement</button>
-          <button role="tab" aria-selected="false" aria-controls="tab-textes" id="tab-btn-textes" data-bind="tabTextes">📝 Textes</button>
-          <button role="tab" aria-selected="false" aria-controls="tab-couleurs" id="tab-btn-couleurs" data-bind="tabCouleurs">🎨 Couleurs</button>
-          <!-- THEME TAB - AJOUTÉ -->
-          <button role="tab" aria-selected="false" aria-controls="tab-theme" id="tab-btn-theme" data-bind="tabTheme">❄️ Thème</button>
-        </div>
-        <div role="tabpanel" id="tab-partenaires" aria-labelledby="tab-btn-partenaires" class="panel">
-          <section class="settings-card">
-            <h2 data-bind="partenairesTitle">Gestion des partenaires</h2>
-            <p class="help" data-bind="partenairesHelp">Ajoutez, modifiez ou supprimez les partenaires par catégorie. Les changements sont sauvegardés automatiquement.</p>
-            <div id="partners-editor"></div>
-          </section>
-        </div>
-        <div role="tabpanel" id="tab-membres" aria-labelledby="tab-btn-membres" class="panel" hidden>
-          <section class="settings-card">
-            <h2 data-bind="membresTitle">Gestion des membres</h2>
-            <p class="help" data-bind="membresHelp">Modifiez les informations des 10 membres de l'équipe.</p>
-            <div id="members-editor"></div>
-          </section>
-        </div>
-        <div role="tabpanel" id="tab-evenement" aria-labelledby="tab-btn-evenement" class="panel" hidden>
-          <section class="settings-card">
-            <h2 data-bind="evenementTitle">Configuration de l'événement</h2>
-            <p class="help" data-bind="evenementHelp">Définissez la date et l'heure du Jour J (fuseau horaire Europe/Paris).</p>
-            <div class="stack">
-              <label>
-                <span data-bind="evenementDateLabel">Date et heure du Jour J</span>
-                <input type="datetime-local" id="event-datetime" data-bind="evenementDatePlaceholder">
-              </label>
-            </div>
-            <div id="event-status" class="status" hidden></div>
-          </section>
-        </div>
-        <div role="tabpanel" id="tab-textes" aria-labelledby="tab-btn-textes" class="panel" hidden>
-          <div id="text-groups"></div>
-        </div>
-        <div role="tabpanel" id="tab-couleurs" aria-labelledby="tab-btn-couleurs" class="panel" hidden>
-          <section class="settings-card">
-            <h2 data-bind="couleursTitle">Personnalisation des couleurs</h2>
-            <p class="help" data-bind="couleursHelp">Modifiez les variables de couleur du thème. Les valeurs par défaut correspondent au thème bleu OREKA.</p>
-            <div class="color-grid" id="color-editor"></div>
-          </section>
-        </div>
-        <!-- THEME PANEL - AJOUTÉ -->
-        <div role="tabpanel" id="tab-theme" aria-labelledby="tab-btn-theme" class="panel" hidden>
-          <div id="theme-panel"></div>
-        </div>
+  <main id="gate" class="wrap gate">
+    <p class="eyebrow">Collectif uniquement</p>
+    <h1>Réglages</h1>
+    <p class="lede">Cette page n’est pas dans le menu du site. Elle sert à modifier le logo, chaque couleur, chaque texte, les membres, les partenaires et la date du compte à rebours.</p>
+    <form id="gate-form">
+      <div class="field">
+        <label for="gate-code">Code d’accès</label>
+        <input id="gate-code" type="password" autocomplete="current-password" required>
       </div>
+      <p class="field-error" id="gate-error" hidden>Code incorrect.</p>
+      <button class="btn btn-primary" type="submit">Entrer</button>
+    </form>
+  </main>
+
+  <main id="editor" class="wrap editor" hidden>
+    <div class="editor-head">
+      <div>
+        <p class="eyebrow">Non public</p>
+        <h1>Régler le site</h1>
+      </div>
+      <div class="actions">
+        <a class="btn btn-ghost" id="preview-link" href="index.html?apercu=1" target="_blank" rel="noopener">Voir l’aperçu</a>
+        <button class="btn btn-primary" id="publish" type="button">Publier sur le site</button>
+      </div>
+    </div>
+
+    <div class="panel-set">
+      <section class="settings-card">
+        <h2>Date du compte à rebours</h2>
+        <div class="stack">
+          <label>Jour et heure, à Paris
+            <input id="field-countdown" type="datetime-local" required>
+          </label>
+          <label>Ligne au-dessus du compteur
+            <input id="field-eyebrow" data-text="eyebrow">
+          </label>
+          <label>Phrase sous le compteur
+            <input id="field-countNote" data-text="countNote">
+          </label>
+          <label class="consent"><input id="sync-date-text" type="checkbox" checked><span>Mettre ces deux phrases à jour quand la date change.</span></label>
+        </div>
+      </section>
+
+      <section class="settings-card">
+        <h2>Logo</h2>
+        <div class="logo-row">
+          <img id="logo-preview" alt="Logo actuel">
+          <label class="btn btn-ghost">Choisir une image
+            <input id="field-logo" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+          </label>
+        </div>
+        <p class="help">Un fichier PNG avec fond transparent garde le détourage. Le logo actuel reste en place tant qu’un nouveau fichier n’est pas publié.</p>
+      </section>
+
+      <section class="settings-card">
+        <h2>Couleurs</h2>
+        <p class="help">Chaque nuance du site : fond, cartes, textes, liens, boutons, filets et pastilles des membres. L’aperçu montre le résultat.</p>
+        <div class="color-grid">
+          <label>Fond <input data-color="bg" type="color" value="#f2f7fc" data-default="#f2f7fc"></label>
+          <label>Cartes <input data-color="surface" type="color" value="#ffffff" data-default="#ffffff"></label>
+          <label>Texte <input data-color="ink" type="color" value="#10243a" data-default="#10243a"></label>
+          <label>Texte secondaire <input data-color="muted" type="color" value="#3a5672" data-default="#3a5672"></label>
+          <label>Texte discret <input data-color="faint" type="color" value="#5d7692" data-default="#5d7692"></label>
+          <label>Bleu <input data-color="pink" type="color" value="#0c6ebd" data-default="#0c6ebd"></label>
+          <label>Bleu foncé <input data-color="pink2" type="color" value="#084e8c" data-default="#084e8c"></label>
+          <label>Bleu clair <input data-color="pinkSoft" type="color" value="#3c94d8" data-default="#3c94d8"></label>
+          <label>Texte sur le bleu <input data-color="inkOnPink" type="color" value="#ffffff" data-default="#ffffff"></label>
+          <label>Lien au survol <input data-color="linkHover" type="color" value="#063864" data-default="#063864"></label>
+          <label>Filets <input data-color="line" type="color" value="#1a78c4" data-default="#1a78c4"></label>
+          <label>Alerte <input data-color="alert" type="color" value="#0a3a66" data-default="#0a3a66"></label>
+          <label>Pastille claire <input data-color="memberLight" type="color" value="#1d74b8" data-default="#1d74b8"></label>
+          <label>Pastille très claire <input data-color="memberLight2" type="color" value="#2f86c8" data-default="#2f86c8"></label>
+        </div>
+      </section>
+
+      <div id="text-groups"></div>
+
+      <section class="settings-card">
+        <h2>Membres du projet</h2>
+        <p class="help">Prénom, nom et rôle. Tant qu’un nom n’est pas publié, le site garde le numéro.</p>
+        <div id="member-list"></div>
+        <button class="btn btn-ghost" id="add-member" type="button">Ajouter un membre</button>
+      </section>
+
+      <section class="settings-card">
+        <h2>Partenaires</h2>
+        <p class="help">Nom, et photo si vous en avez une. L’ordre est celui de la liste qui tourne.</p>
+        <div id="partner-list"></div>
+        <button class="btn btn-ghost" id="add-partner" type="button">Ajouter un partenaire</button>
+      </section>
+
+      <section class="settings-card">
+        <h2>Publication</h2>
+        <p class="help">L’aperçu reste dans ce navigateur. Pour publier, le jeton doit pouvoir écrire le contenu du dépôt <strong>oreka-metz.github.io</strong>. Il reste dans cet onglet seulement, jusqu’à sa fermeture, et il n’est pas enregistré dans le site.</p>
+        <ol class="help">
+          <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Créer un jeton fin</a> : propriétaire <strong>oreka-metz</strong>, dépôt <strong>oreka-metz.github.io</strong> seulement, permission <strong>Contents</strong> sur <strong>Read and write</strong>.</li>
+          <li>Ne cochez pas le droit classique <strong>repo</strong> : il permet de modifier tout le dépôt, pas seulement les textes et les images.</li>
+          <li>Collez le jeton, puis publiez. Le site public se met à jour en une minute environ.</li>
+        </ol>
+        <div class="field">
+          <label for="token">Jeton GitHub</label>
+          <input id="token" type="password" autocomplete="off">
+        </div>
+        <button class="btn btn-ghost" id="forget-token" type="button">Oublier le jeton</button>
+        <p class="status" id="status" hidden></p>
+      </section>
     </div>
   </main>
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div>
-        <a class="brand" href="index.html" aria-label="Oreka Metz" data-bind-aria="brandLabel">
-          <img data-logo src="assets/logo-officiel.png?v=3" width="882" height="691" alt="">
-        </a>
-        <p data-bind="footerDescription">Projet étudiant de l'IAE Metz — Promotion 2027</p>
-      </div>
-      <nav aria-label="Liens utiles">
-        <p class="footer-label" data-bind="footerNavLabel">Navigation</p>
-        <a href="index.html#jour" data-bind="navJour">Jour J</a>
-        <a href="index.html#partenaires" data-bind="navPartners">Partenaires</a>
-        <a href="index.html#oreka" data-bind="navProject">OREKA</a>
-        <a href="index.html#rejoindre" data-bind="navCta">Devenir partenaire</a>
-        <a href="mentions.html" data-bind="navMentions">Mentions légales</a>
-      </nav>
-      <div>
-        <p class="footer-label" data-bind="footerContactLabel">Contact</p>
-        <a href="mailto:siahmedalaa@gmail.com" data-bind="footerEmail">siahmedalaa@gmail.com</a>
-        <a href="https://www.iae-metz.fr" target="_blank" rel="noopener" data-bind="footerIae">IAE Metz</a>
-        <img class="mark-official" src="assets/logo.svg" alt="Marque officielle" data-logo-svg>
-      </div>
-    </div>
-    <div class="wrap footer-base">
-      <p data-bind="footerCopyright">© 2024 OREKA — Tous droits réservés</p>
-      <p><a href="mentions.html" data-bind="navMentions">Mentions légales</a></p>
-    </div>
-  </footer>
-  <!-- THEME MANAGER - AJOUTÉ -->
-  <script src="js/theme-manager.js"></script>
-  <script src="js/theme-auto.js"></script>
-  <script src="js/theme-admin.js"></script>
+
+  <script src="js/text-catalog.js"></script>
+  <script src="js/config.js"></script>
   <script src="js/reglages.js"></script>
 </body>
 </html>

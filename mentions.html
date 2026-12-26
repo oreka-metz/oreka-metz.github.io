@@ -13,8 +13,6 @@
   <meta name="description" data-bind-content="mentionsDescription" content="Mentions légales du site officiel du collectif universitaire OREKA, à Metz.">
   <meta name="theme-color" content="#f2f7fc">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <!-- THEME SYSTEM - AJOUTÉ -->
-  <link rel="stylesheet" href="css/themes.css">
   <link rel="stylesheet" href="css/styles.css">
   <script>document.documentElement.classList.replace("no-js","js");</script>
 </head>
@@ -36,76 +34,32 @@
       </nav>
     </div>
   </header>
-  <main id="contenu" class="legal">
-    <div class="wrap">
-      <h1 data-bind="mentionsTitle">Mentions légales</h1>
-      <section aria-labelledby="editeur-title">
-        <h2 id="editeur-title" data-bind="mentionsEditeurTitle">Éditeur du site</h2>
-        <p data-bind="mentionsEditeur">Le site <strong>oreka-metz.github.io</strong> est édité par le collectif <strong>OREKA</strong>, composé de 10 étudiantes et étudiants de l'<abbr title="Institut d'Administration des Entreprises">IAE</abbr> de Metz, dans le cadre de leur projet de management et développement de systèmes hôteliers.</p>
-        <p data-bind="mentionsContact">Contact : <a href="mailto:siahmedalaa@gmail.com" data-bind="footerEmail">siahmedalaa@gmail.com</a></p>
-      </section>
-      <section aria-labelledby="hebergement-title">
-        <h2 id="hebergement-title" data-bind="mentionsHebergementTitle">Hébergement</h2>
-        <p data-bind="mentionsHebergement">Ce site est hébergé par <strong>GitHub Pages</strong> :</p>
-        <address data-bind="mentionsHebergementAddress">GitHub, Inc.<br>88 Colin P Kelly Jr St<br>San Francisco, CA 94107<br>États-Unis</address>
-      </section>
-      <section aria-labelledby="propriete-title">
-        <h2 id="propriete-title" data-bind="mentionsProprieteTitle">Propriété intellectuelle</h2>
-        <p data-bind="mentionsPropriete">L'ensemble des éléments composant ce site (textes, images, logos, code, mise en page) sont la propriété exclusive du collectif OREKA ou font l'objet d'une autorisation d'utilisation. Toute reproduction, représentation, modification, publication, transmission, dénaturation, totale ou partielle du site ou de son contenu, par quelque procédé que ce soit, sans autorisation préalable et écrite, est interdite.</p>
-      </section>
-      <section aria-labelledby="donnees-title">
-        <h2 id="donnees-title" data-bind="mentionsDonneesTitle">Données personnelles</h2>
-        <p data-bind="mentionsDonnees">Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité des données vous concernant.</p>
-        <p data-bind="mentionsDonneesContact">Pour exercer ces droits : <a href="mailto:siahmedalaa@gmail.com">siahmedalaa@gmail.com</a></p>
-        <p data-bind="mentionsFormulaire">Les données collectées via le formulaire de partenariat sont destinées exclusivement à l'équipe OREKA pour le traitement de votre candidature. Elles ne sont pas transmises à des tiers.</p>
-      </section>
-      <section aria-labelledby="cookies-title">
-        <h2 id="cookies-title" data-bind="mentionsCookiesTitle">Cookies</h2>
-        <p data-bind="mentionsCookies">Ce site n'utilise <strong>aucun cookie de suivi</strong>, publicitaire ou analytique tiers. Seuls des cookies techniques indispensables au fonctionnement (session, préférences de thème) peuvent être déposés.</p>
-      </section>
-      <section aria-labelledby="liens-title">
-        <h2 id="liens-title" data-bind="mentionsLiensTitle">Liens hypertextes</h2>
-        <p data-bind="mentionsLiens">Le site peut contenir des liens vers des sites tiers. Le collectif OREKA n'exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu.</p>
-      </section>
-      <section aria-labelledby="droit-title">
-        <h2 id="droit-title" data-bind="mentionsDroitTitle">Droit applicable</h2>
-        <p data-bind="mentionsDroit">Ces mentions légales sont régies par le droit français. Tout litige relève de la compétence des tribunaux français.</p>
-      </section>
-    </div>
+  <main id="contenu" class="wrap legal">
+    <header class="page-hero">
+      <p class="eyebrow" data-bind="mentionsEyebrow">Collectif OREKA · Metz</p>
+      <h1 data-bind="mentionsH1">Mentions légales</h1>
+    </header>
+    <h2 data-bind="mentionsEditorH">Éditeur</h2>
+    <p data-bind="mentionsEditor">Le site est le site officiel d’OREKA, projet de 10 étudiantes et étudiants de l’IAE Metz, en management et développement de systèmes hôteliers. Il présente le groupe et recueille des propositions de partenariat : hôtels, restaurants et traiteurs pour le projet, animateurs et DJ pour le jour de l’événement.</p>
+    <h2 data-bind="mentionsHostH">Hébergement</h2>
+    <p data-bind="mentionsHost">Le site est hébergé gratuitement par GitHub Pages, service de GitHub, Inc., San Francisco, États-Unis. La consultation se fait en HTTPS.</p>
+    <h2 data-bind="mentionsSignH">Signe et textes</h2>
+    <p data-bind="mentionsSign">Le logo affiché est le fichier officiel : le ruban rose, le cercle, le mot Oreka, Metz, les deux points roses, et la ligne « Le QG de l’hospitalité · Metz 2026 ». Le compte à rebours vise une date indicative, le jeudi 11 mars 2027. Le collectif confirmera le jour exact. Les textes présentent le projet à partir des éléments communiqués par le groupe : 10 membres, étudiants à l’IAE Metz, un appel aux hôtels, restaurants et traiteurs, et un appel aux animateurs et DJ pour le jour de l’événement.</p>
+    <h2 data-bind="mentionsDataH">Données personnelles</h2>
+    <p data-bind="mentionsData">Le formulaire « Devenir partenaire » demande un type de partenaire, un nom, un établissement, un e-mail et, si vous le souhaitez, un court message. Ces informations servent uniquement à répondre à la demande de partenariat.</p>
+    <p><span data-bind="mentionsDataFlow">La demande s’affiche d’abord dans votre navigateur. Elle n’est transmise qu’après votre confirmation, vers</span> <a href="mailto:siahmedalaa@gmail.com" data-bind="mentionsInbox">siahmedalaa@gmail.com</a><span data-bind="mentionsDataFlow2">, par le service FormSubmit. Cette étape peut demander une vérification anti-spam. Vous pouvez aussi ouvrir le message dans votre messagerie ou le copier. Un brouillon peut rester dans la session de votre navigateur, sur votre appareil, jusqu’à la fermeture de l’onglet ou jusqu’à l’envoi.</span></p>
+    <p data-bind="mentionsDataKeep">Les messages restent dans cette boîte mail jusqu’à ce que le collectif les supprime. Pour demander l’accès, la correction ou la suppression de vos informations, écrivez à cette même adresse. Le site ne dépose pas de cookie de suivi. Les polices sont servies par le site lui-même.</p>
+    <h2 data-bind="mentionsContactH">Contact</h2>
+    <p><span data-bind="mentionsContactLead">Pour proposer un partenariat, utilisez la page</span> <a href="index.html#rejoindre" data-bind="mentionsContactCta">Devenir partenaire</a><span data-bind="mentionsContactMid">. Les demandes arrivent à</span> <a href="mailto:siahmedalaa@gmail.com" data-bind="mentionsInbox">siahmedalaa@gmail.com</a><span data-bind="mentionsContactEnd">.</span></p>
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div>
-        <a class="brand" href="index.html" aria-label="Oreka Metz" data-bind-aria="brandLabel">
-          <img data-logo src="assets/logo-officiel.png?v=3" width="882" height="691" alt="">
-        </a>
-        <p data-bind="footerDescription">Projet étudiant de l'IAE Metz — Promotion 2027</p>
-      </div>
-      <nav aria-label="Liens utiles">
-        <p class="footer-label" data-bind="footerNavLabel">Navigation</p>
-        <a href="index.html#jour" data-bind="navJour">Jour J</a>
-        <a href="index.html#partenaires" data-bind="navPartners">Partenaires</a>
-        <a href="index.html#oreka" data-bind="navProject">OREKA</a>
-        <a href="index.html#rejoindre" data-bind="navCta">Devenir partenaire</a>
-        <a href="mentions.html" data-bind="navMentions">Mentions légales</a>
-      </nav>
-      <div>
-        <p class="footer-label" data-bind="footerContactLabel">Contact</p>
-        <a href="mailto:siahmedalaa@gmail.com" data-bind="footerEmail">siahmedalaa@gmail.com</a>
-        <a href="https://www.iae-metz.fr" target="_blank" rel="noopener" data-bind="footerIae">IAE Metz</a>
-        <img class="mark-official" src="assets/logo.svg" alt="Marque officielle" data-logo-svg>
-      </div>
-    </div>
     <div class="wrap footer-base">
-      <p data-bind="footerCopyright">© 2024 OREKA — Tous droits réservés</p>
-      <p><a href="mentions.html" data-bind="navMentions">Mentions légales</a></p>
+      <p data-bind="copyright">© 2026 Collectif OREKA</p>
+      <a href="index.html" data-bind="backHome">Retour au site</a>
     </div>
   </footer>
-  <!-- THEME MANAGER - AJOUTÉ -->
-  <script src="js/theme-manager.js"></script>
-  <!-- Optionnel : auto-season -->
-  <!-- <script src="js/theme-auto.js"></script> -->
-  <script src="js/main.js"></script>
-  <script src="js/content.js"></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/content.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
