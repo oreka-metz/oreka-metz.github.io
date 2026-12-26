@@ -70,58 +70,29 @@
         </div>
       </header>
 
-      <!-- HERO -->
+      <!-- HERO (contenu original) -->
       <section class="hero premium-reveal up-reveal" id="jour" aria-labelledby="hero-title" style="--premium-delay: 0.1s;">
         <div class="wrap hero-open">
-          <h1 id="hero-title" class="sr split-text" data-split data-bind="heroTitle">OREKA</h1>
-          <p class="eyebrow" data-bind="eyebrow">Projet hôtelier IAE Metz · Promotion 2027</p>
+          <h1 id="hero-title" class="sr split-text" data-split data-bind="heroTitle">Oreka Metz, compte à rebours du jour J</h1>
+          <p class="eyebrow" data-bind="eyebrow">Jour J · mars 2027</p>
           <img class="hero-logo" data-logo src="assets/logo-officiel.png?v=4" width="882" height="691" alt="OREKA" data-bind-alt="heroLogoAlt">
           <div class="count" data-countdown aria-hidden="true">
-            <div><strong data-count="days" data-counter data-target="500" data-suffix="J">00</strong><span data-bind="unitDays">jours</span></div>
+            <div><strong data-count="days">00</strong><span data-bind="unitDays">jours</span></div>
             <div><strong data-count="hours">00</strong><span data-bind="unitHours">heures</span></div>
             <div><strong data-count="minutes">00</strong><span data-bind="unitMinutes">minutes</span></div>
             <div><strong data-count="seconds">00</strong><span data-bind="unitSeconds">secondes</span></div>
           </div>
-          <p class="count-note" data-bind="countNote">Date indicative : 11 mars 2027 · Le collectif confirmera le jour exact.</p>
+          <p class="sr" id="count-live" aria-live="polite"></p>
+          <p class="count-note" data-bind="countNote">jeudi 11 mars 2027</p>
           <div class="actions">
             <a class="btn btn-3d" href="#rejoindre" data-bind="heroCta">Devenir partenaire</a>
-            <a class="btn btn-outline-3d" href="#oreka" data-bind="heroSecondary">Découvrir l’équipe</a>
+            <a class="btn btn-outline-3d" href="#oreka" data-bind="heroSecondary">Lire la présentation</a>
           </div>
         </div>
       </section>
 
-      <!-- STATS -->
-      <section class="stats-section up-reveal stagger" style="--premium-delay: 0.2s;">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div>
-              <p class="eyebrow" data-bind="projectEyebrow">Quelques chiffres</p>
-              <h2 id="stats-title" style="font-family:var(--serif); font-size:clamp(2.5rem,5vw,3.5rem); font-weight:800; margin-bottom:1rem;">Notre projet en chiffres</h2>
-            </div>
-          </div>
-          <div class="stats-grid">
-            <div class="stat-item">
-              <span class="stat-number" data-counter data-target="10">0</span>
-              <span class="stat-label">Membres du collectif</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number" data-counter data-target="2027">0</span>
-              <span class="stat-label">Année du Jour J</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number" data-counter data-target="5" data-suffix="+">0</span>
-              <span class="stat-label">Catégories de partenaires</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-number" data-counter data-target="1">0</span>
-              <span class="stat-label">Projet hôtelier innovant</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- PARTENAIRES -->
-      <section class="section" id="partenaires" aria-labelledby="partners-title">
+      <!-- PARTENAIRES (contenu original) -->
+      <section class="section premium-reveal up-reveal stagger" id="partenaires" aria-labelledby="partners-title" style="--premium-delay: 0.2s;">
         <div class="wrap">
           <div class="section-head reveal">
             <span class="index-no" data-bind="sectionIndex1">01</span>
@@ -159,7 +130,7 @@
         </div>
       </section>
 
-      <!-- OREKA / ÉQUIPE -->
+      <!-- OREKA / ÉQUIPE (contenu original) -->
       <section class="section band premium-reveal up-reveal stagger" id="oreka" aria-labelledby="oreka-title" style="--premium-delay: 0.3s;">
         <div class="wrap present">
           <div class="reveal">
@@ -185,111 +156,8 @@
         </div>
       </section>
 
-      <!-- TIMELINE -->
-      <section class="timeline-section up-reveal stagger" style="--premium-delay: 0.4s;">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div>
-              <p class="eyebrow">Notre parcours</p>
-              <h2 style="font-family:var(--serif); font-size:clamp(2.5rem,5vw,3.5rem); font-weight:800; margin-bottom:1rem;">Étape par étape</h2>
-            </div>
-          </div>
-          <div class="timeline">
-            <div class="timeline-item" style="--item-index: 0;">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content">
-                <span class="timeline-year">Sept. 2024</span>
-                <h3 class="timeline-title">Lancement du collectif OREKA</h3>
-                <p class="timeline-desc">10 étudiants de l’IAE Metz se réunissent autour d’un projet hôtelier innovant.</p>
-              </div>
-            </div>
-            <div class="timeline-item" style="--item-index: 1;">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content">
-                <span class="timeline-year">Mars 2025</span>
-                <h3 class="timeline-title">Premiers partenaires</h3>
-                <p class="timeline-desc">Hôtels, restaurants et traiteurs rejoignent l’aventure pour soutenir le projet.</p>
-              </div>
-            </div>
-            <div class="timeline-item" style="--item-index: 2;">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content">
-                <span class="timeline-year">Juin 2026</span>
-                <h3 class="timeline-title">Site officiel en ligne</h3>
-                <p class="timeline-desc">Le site oreka-metz.github.io est publié avec compte à rebours et formulaire de partenariat.</p>
-              </div>
-            </div>
-            <div class="timeline-item" style="--item-index: 3;">
-              <div class="timeline-marker"></div>
-              <div class="timeline-content">
-                <span class="timeline-year">11 mars 2027</span>
-                <h3 class="timeline-title">Le Jour J</h3>
-                <p class="timeline-desc">Événement de clôture du projet avec l’ensemble des partenaires et invités.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- TÉMOIGNAGES -->
-      <section class="testimonials-section up-reveal stagger" style="--premium-delay: 0.5s;">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <div>
-              <p class="eyebrow">Ils parlent de nous</p>
-              <h2 style="font-family:var(--serif); font-size:clamp(2.5rem,5vw,3.5rem); font-weight:800; margin-bottom:1rem;">Témoignages</h2>
-            </div>
-          </div>
-          <div class="testimonial-grid">
-            <article class="testimonial-card">
-              <p class="testimonial-text">OREKA incarne parfaitement l’esprit d’entrepreneuriat et de gestion hôtelière que nous cherchons à encourager chez nos futurs collaborateurs.</p>
-              <div class="testimonial-author">
-                <div class="testimonial-avatar">LM</div>
-                <div class="testimonial-info">
-                  <h4>Laura Martin</h4>
-                  <p>Directrice, La Citadelle Metz</p>
-                </div>
-              </div>
-            </article>
-            <article class="testimonial-card">
-              <p class="testimonial-text">Un projet étudiant structuré, ambitieux et porteur de sens. Nous sommes fiers d’accompagner OREKA dans cette aventure.</p>
-              <div class="testimonial-author">
-                <div class="testimonial-avatar">IA</div>
-                <div class="testimonial-info">
-                  <h4>Ibrahim Amari</h4>
-                  <p>Responsable partenariats, IAE Metz</p>
-                </div>
-              </div>
-            </article>
-            <article class="testimonial-card">
-              <p class="testimonial-text">L’équipe OREKA fait preuve d’un professionnalisme remarquable. Leur vision de l’hôtellerie de demain est inspirante.</p>
-              <div class="testimonial-author">
-                <div class="testimonial-avatar">SB</div>
-                <div class="testimonial-info">
-                  <h4>Sophie Blanc</h4>
-                  <p>Geante du tourisme, Grand Est</p>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- CTA FINAL -->
-      <section class="cta-section up-reveal stagger" style="--premium-delay: 0.6s;">
-        <div class="cta-bg"></div>
-        <div class="wrap cta-content">
-          <h2>Prêt à devenir partenaire ?</h2>
-          <p>Rejoignez l’aventure OREKA et associez votre image à un projet étudiant ambitieux.</p>
-          <div class="actions" style="justify-content:center; gap:1rem; margin-top:2rem;">
-            <a class="btn btn-3d" href="#rejoindre" style="color:var(--ink-on-pink);">Déposer une candidature</a>
-            <a class="btn btn-outline-3d" href="mentions.html" style="color:var(--ink-on-pink); border-color:var(--ink-on-pink);">En savoir plus</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- FORMULAIRE -->
-      <section class="section" id="rejoindre" aria-labelledby="partner-title">
+      <!-- FORMULAIRE PARTENARIAT (contenu original) -->
+      <section class="section premium-reveal up-reveal stagger" id="rejoindre" aria-labelledby="partner-title" style="--premium-delay: 0.4s;">
         <div class="wrap form-compact">
           <div class="section-head reveal">
             <span class="index-no" data-bind="sectionIndex2">02</span>
