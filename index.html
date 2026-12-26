@@ -33,6 +33,7 @@
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/premium.css">
   <link rel="stylesheet" href="css/transitions.css">
+  <link rel="stylesheet" href="css/content-transition.css">
   <script>document.documentElement.classList.replace("no-js","js");</script>
   <script id="site-ld" type="application/ld+json">
   {
@@ -80,8 +81,9 @@
     </div>
   </header>
 
-  <main id="contenu">
-    <section class="hero premium-reveal" id="jour" aria-labelledby="hero-title" style="--premium-delay: 0.1s;">
+  <div id="content-router">
+    <main id="contenu" class="content-view content-active">
+      <section class="hero premium-reveal" id="jour" aria-labelledby="hero-title" style="--premium-delay: 0.1s;">
       <div class="wrap hero-open">
         <h1 id="hero-title" class="sr" data-bind="heroTitle">Oreka Metz, compte à rebours du jour J</h1>
         <img class="hero-logo" data-logo src="assets/logo-officiel.png?v=3" width="882" height="691" alt="OREKA" data-bind-alt="heroLogoAlt">
@@ -246,6 +248,7 @@
       </div>
     </section>
   </main>
+</div>
 
   <footer class="site-footer premium-reveal" style="--premium-delay: 0.5s;">
     <div class="wrap footer-grid">

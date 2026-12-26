@@ -1,0 +1,56 @@
+/* ============================================================
+   OREKA — Content Transitions (AJAZ-style)
+   Fondu enchaîné entre les pages sans rechargement complet
+   ============================================================ */
+
+/* Conteneur principal de transition */
+#content-router {
+  position: relative;
+  min-height: 60vh;
+}
+
+/* Chaque vue de contenu */
+.content-view {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s var(--premium-ease), transform 0.5s var(--premium-ease);
+  transform: translateY(20px);
+}
+
+/* Vue active (visible) */
+.content-view.content-active {
+  position: relative;
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Vue en sortie */
+.content-view.content-exiting {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-20px);
+}
+
+/* Vue en entrée */
+.content-view.content-entering {
+  animation: contentFadeIn 0.6s var(--premium-ease) forwards;
+}
+
+@keyframes contentFadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Empêcher le scroll pendant la transition */
+body.content-transitioning {
+  overflow: hidden;
+}
+
+/* --- Responsive --- */
+@media (max-width: 700px) {
+  #content-router { min-height: 50vh; }
+}
