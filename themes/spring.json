@@ -1,0 +1,44 @@
+{
+  "id": "spring",
+  "name": "Printemps",
+  "description": "Thème frais vert tendre et rose poudré",
+  "season": "spring",
+  "colors": {
+    "bg": "#f5fdf6",
+    "surface": "#ffffff",
+    "ink": "#1b2d1b",
+    "muted": "#3d5a3d",
+    "faint": "#6a8a6a",
+    "lineColor": "#2e7d32",
+    "pink": "#e91e63",
+    "pink2": "#c2185b",
+    "pinkSoft": "#f06292",
+    "inkOnPink": "#ffffff",
+    "linkHover": "#ad1457",
+    "alert": "#c2185b",
+    "memberLight": "#4caf50",
+    "memberLight2": "#66bb6a"
+  },
+  "assets": {
+    "logo": "assets/themes/spring/logo-spring.svg",
+    "logoSvg": "assets/themes/spring/logo-spring.svg",
+    "ogImage": "assets/themes/spring/og-spring.png",
+    "favicon": "assets/themes/spring/favicon-spring.svg",
+    "icon192": "assets/themes/spring/icon-192-spring.png"
+  },
+  "meta": {
+    "themeColor": "#f5fdf6",
+    "ogTitle": "OREKA — Printemps 🌸",
+    "ogDescription": "L'équipe OREKA fleurit pour le printemps !",
+    "twitterTitle": "OREKA — Edition Printemps",
+    "twitterDescription": "Un vent frais souffle sur OREKA 🌱"
+  },
+  "texts": {
+    "eyebrow": "Édition Printemps 🌸",
+    "heroTitle": "OREKA",
+    "heroSubtitle": "Le renouveau printanier",
+    "heroLeade": "10 étudiantes et étudiants en management hôtelier. Comme la nature, notre projet s'épanouit.",
+    "ctaPrimary": "Devenir partenaire",
+    "ctaSecondary": "Nous contacter"
+  }
+}

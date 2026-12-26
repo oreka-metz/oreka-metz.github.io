@@ -1,0 +1,44 @@
+{
+  "id": "default",
+  "name": "OREKA Bleu",
+  "description": "Thème original bleu professionnel",
+  "season": null,
+  "colors": {
+    "bg": "#f2f7fc",
+    "surface": "#ffffff",
+    "ink": "#10243a",
+    "muted": "#3a5672",
+    "faint": "#5d7692",
+    "lineColor": "#1a78c4",
+    "pink": "#0c6ebd",
+    "pink2": "#084e8c",
+    "pinkSoft": "#3c94d8",
+    "inkOnPink": "#ffffff",
+    "linkHover": "#063864",
+    "alert": "#0a3a66",
+    "memberLight": "#1d74b8",
+    "memberLight2": "#2f86c8"
+  },
+  "assets": {
+    "logo": "assets/logo-officiel.png",
+    "logoSvg": "assets/logo.svg",
+    "ogImage": "assets/og.png",
+    "favicon": "assets/favicon.svg",
+    "icon192": "assets/icon-192.png"
+  },
+  "meta": {
+    "themeColor": "#f2f7fc",
+    "ogTitle": "OREKA — Le jour J, les partenaires",
+    "ogDescription": "10 étudiants de l'IAE Metz. Jour J indicatif le 11 mars 2027. Hôtels, restaurants, traiteurs, animateurs et DJ.",
+    "twitterTitle": "OREKA — Metz",
+    "twitterDescription": "OREKA, projet de l'IAE Metz. Jour J indicatif le 11 mars 2027, partenaires et formulaire."
+  },
+  "texts": {
+    "eyebrow": "Projet hôtelier IAE Metz",
+    "heroTitle": "OREKA",
+    "heroSubtitle": "Le jour J approche",
+    "heroLeade": "10 étudiantes et étudiants en management et développement de systèmes hôteliers. Préparons ensemble l'événement de l'année.",
+    "ctaPrimary": "Devenir partenaire",
+    "ctaSecondary": "Nous contacter"
+  }
+}

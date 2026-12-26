@@ -1,0 +1,44 @@
+{
+  "id": "winter",
+  "name": "Hiver / Noël",
+  "description": "Thème festif rouge, or et vert sapin",
+  "season": "winter",
+  "colors": {
+    "bg": "#faf8f5",
+    "surface": "#ffffff",
+    "ink": "#1a1a2e",
+    "muted": "#4a4a6a",
+    "faint": "#7a7a9a",
+    "lineColor": "#2d5a27",
+    "pink": "#c41e3a",
+    "pink2": "#8b1538",
+    "pinkSoft": "#e84d5a",
+    "inkOnPink": "#ffffff",
+    "linkHover": "#6b0f25",
+    "alert": "#8b1538",
+    "memberLight": "#d4a51e",
+    "memberLight2": "#c9a84a"
+  },
+  "assets": {
+    "logo": "assets/themes/winter/logo-winter.svg",
+    "logoSvg": "assets/themes/winter/logo-winter.svg",
+    "ogImage": "assets/themes/winter/og-winter.png",
+    "favicon": "assets/themes/winter/favicon-winter.svg",
+    "icon192": "assets/themes/winter/icon-192-winter.png"
+  },
+  "meta": {
+    "themeColor": "#faf8f5",
+    "ogTitle": "OREKA — Joyeuses Fêtes ❄️",
+    "ogDescription": "OREKA se pare de ses habits d'hiver. Découvrez notre projet festif !",
+    "twitterTitle": "OREKA — Edition Hiver",
+    "twitterDescription": "L'équipe OREKA vous souhaite d'heureuses fêtes ! 🎄"
+  },
+  "texts": {
+    "eyebrow": "Édition Hiver ❄️",
+    "heroTitle": "OREKA",
+    "heroSubtitle": "La magie de l'hiver",
+    "heroLeade": "10 étudiantes et étudiants en management hôtelier. L'esprit des fêtes illumine notre projet.",
+    "ctaPrimary": "Devenir partenaire",
+    "ctaSecondary": "Nous contacter"
+  }
+}

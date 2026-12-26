@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="orb1" cx="20%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#e07b39" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#e07b39" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="80%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#d4a51e" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#d4a51e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb3" cx="10%" cy="90%" r="45%">
+      <stop offset="0%" stop-color="#c45a1a" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#c45a1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e07b39"/>
+      <stop offset="50%" stop-color="#d4a51e"/>
+      <stop offset="100%" stop-color="#c45a1a"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  
+  <rect width="1200" height="630" fill="#fdf8f3"/>
+  <ellipse cx="150" cy="80" rx="380" ry="180" fill="url(#orb1)"/>
+  <ellipse cx="1050" cy="580" rx="350" ry="180" fill="url(#orb2)"/>
+  <ellipse cx="100" cy="600" rx="300" ry="150" fill="url(#orb3)"/>
+  
+  <g fill="#e07b39" opacity="0.08">
+    <path d="M200,120 Q210,110 220,120 Q215,115 210,113 Q205,115 200,120" transform="rotate(-15 210 115)"/>
+    <path d="M400,80 Q410,70 420,80 Q415,75 410,73 Q405,75 400,80" transform="rotate(20 410 75)"/>
+    <path d="M600,180 Q610,170 620,180 Q615,175 610,173 Q605,175 600,180" transform="rotate(-10 610 175)"/>
+    <path d="M850,100 Q860,90 870,100 Q865,95 860,93 Q855,95 850,100" transform="rotate(15 860 95)"/>
+    <path d="M1050,200 Q1060,190 1070,200 Q1065,195 1060,193 Q1055,195 1050,200" transform="rotate(-25 1060 195)"/>
+    <path d="M250,400 Q260,390 270,400 Q265,395 260,393 Q255,395 250,400" transform="rotate(-20 260 395)"/>
+    <path d="M500,480 Q510,470 520,480 Q515,475 510,473 Q505,475 500,480" transform="rotate(10 510 475)"/>
+    <path d="M750,450 Q760,440 770,450 Q765,445 760,443 Q755,445 750,450" transform="rotate(-5 760 445)"/>
+    <path d="M980,380 Q990,370 1000,380 Q995,375 990,373 Q985,375 980,380" transform="rotate(25 990 375)"/>
+    <path d="M1150,500 Q1160,490 1170,500 Q1165,495 1160,493 Q1155,495 1150,500" transform="rotate(-30 1160 495)"/>
+  </g>
+  
+  <g transform="translate(120, 120)">
+    <rect x="0" y="0" width="280" height="56" rx="28" fill="#c45a1a"/>
+    <text x="140" y="38" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="20" fill="#ffffff" letter-spacing="1.5">🍂 EDITION AUTOMNE</text>
+    
+    <text x="0" y="160" font-family="Fraunces, Georgia, serif" font-weight="560" font-size="110" fill="url(#titleGrad)" filter="url(#glow)">OREKA</text>
+    
+    <text x="0" y="250" font-family="Manrope, Arial, sans-serif" font-weight="600" font-size="36" fill="#2d1b1b">La chaleur de l'automne</text>
+    
+    <text x="0" y="340" font-family="Manrope, Arial, sans-serif" font-weight="400" font-size="24" fill="#5a3d3d">10 étudiantes &amp; étudiants en management hôtelier • IAE Metz</text>
+    
+    <g transform="translate(0, 420)">
+      <rect x="0" y="0" width="160" height="4" fill="#e07b39" rx="2"/>
+      <text x="0" y="50" font-family="Fraunces, Georgia, serif" font-weight="560" font-size="32" fill="#2d1b1b">Jour J : 11 mars 2027</text>
+    </g>
+    
+    <g transform="translate(0, 500)">
+      <text x="0" y="0" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="16" fill="#c45a1a" letter-spacing="1.5" text-transform="uppercase">PARTENAIRES RECHERCHÉS</text>
+      <g transform="translate(0, 35)">
+        <rect x="0" y="0" width="140" height="40" rx="20" fill="#e07b39"/>
+        <text x="70" y="27" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="14" fill="#ffffff">🏨 Hôtels</text>
+      </g>
+      <g transform="translate(160, 35)">
+        <rect x="0" y="0" width="160" height="40" rx="20" fill="#d4a51e"/>
+        <text x="80" y="27" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="14" fill="#2d1b1b">🍽️ Restaurants</text>
+      </g>
+      <g transform="translate(340, 35)">
+        <rect x="0" y="0" width="140" height="40" rx="20" fill="#c45a1a"/>
+        <text x="70" y="27" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="14" fill="#ffffff">🎭 Animateurs</text>
+      </g>
+      <g transform="translate(500, 35)">
+        <rect x="0" y="0" width="110" height="40" rx="20" fill="#a04815"/>
+        <text x="55" y="27" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="14" fill="#ffffff">🎧 DJ</text>
+      </g>
+    </g>
+  </g>
+  
+  <g transform="translate(900, 180)" opacity="0.12">
+    <text x="0" y="0" font-family="Fraunces, Georgia, serif" font-weight="560" font-size="200" fill="#e07b39">🍂</text>
+    <text x="80" y="80" font-family="Fraunces, Georgia, serif" font-weight="560" font-size="150" fill="#d4a51e">🍁</text>
+    <text x="-40" y="160" font-family="Fraunces, Georgia, serif" font-weight="560" font-size="180" fill="#c45a1a">🌰</text>
+  </g>
+  
+  <text x="1180" y="600" text-anchor="end" font-family="Manrope, Arial, sans-serif" font-weight="700" font-size="16" fill="#8a6a6a" letter-spacing="2">OREKA-METZ.GITHUB.IO</text>
+</svg>

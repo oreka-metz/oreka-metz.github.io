@@ -1,0 +1,24 @@
+{
+  "name": "oreka-metz",
+  "version": "1.0.0",
+  "description": "Site officiel OREKA - Projet hôtelier IAE Metz",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "build:css": "node scripts/generate-themes-css.js",
+    "build:og": "node scripts/build-og-images.js",
+    "build": "npm run build:css && npm run build:og",
+    "theme:winter": "node scripts/set-theme.js winter",
+    "theme:spring": "node scripts/set-theme.js spring",
+    "theme:summer": "node scripts/set-theme.js summer",
+    "theme:autumn": "node scripts/set-theme.js autumn",
+    "theme:default": "node scripts/set-theme.js default",
+    "deploy": "git add -A && git commit -m 'chore: deploy' && git push"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
